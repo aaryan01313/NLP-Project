@@ -1,0 +1,371 @@
+{
+  "best_model_id": "naive_bayes_tfidf_f109639b",
+  "best_algorithm": "naive_bayes",
+  "vectorizer": "tfidf",
+  "ngram_range": [
+    1,
+    2
+  ],
+  "models": [
+    {
+      "model_id": "naive_bayes_tfidf_f109639b",
+      "algorithm": "naive_bayes",
+      "vectorizer": "tfidf",
+      "accuracy": 0.619,
+      "precision_macro": 0.75,
+      "recall_macro": 0.619,
+      "f1_macro": 0.62,
+      "confusion_matrix": [
+        [
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          2,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          2,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          2,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          3
+        ]
+      ],
+      "classes": [
+        "Compliance",
+        "Finance",
+        "General Documentation",
+        "Human Resources",
+        "Information Technology",
+        "Legal",
+        "Operations"
+      ],
+      "train_size": 63,
+      "test_size": 21,
+      "ngram_range": [
+        1,
+        2
+      ],
+      "supports_probabilities": true
+    },
+    {
+      "model_id": "logistic_regression_tfidf_f8867c9a",
+      "algorithm": "logistic_regression",
+      "vectorizer": "tfidf",
+      "accuracy": 0.5714,
+      "precision_macro": 0.7071,
+      "recall_macro": 0.5714,
+      "f1_macro": 0.5786,
+      "confusion_matrix": [
+        [
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          2,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          2,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          3
+        ]
+      ],
+      "classes": [
+        "Compliance",
+        "Finance",
+        "General Documentation",
+        "Human Resources",
+        "Information Technology",
+        "Legal",
+        "Operations"
+      ],
+      "train_size": 63,
+      "test_size": 21,
+      "ngram_range": [
+        1,
+        2
+      ],
+      "supports_probabilities": true
+    },
+    {
+      "model_id": "linear_svm_tfidf_14ba636e",
+      "algorithm": "linear_svm",
+      "vectorizer": "tfidf",
+      "accuracy": 0.5714,
+      "precision_macro": 0.7119,
+      "recall_macro": 0.5714,
+      "f1_macro": 0.5717,
+      "confusion_matrix": [
+        [
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          2,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          2,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          2,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          3
+        ]
+      ],
+      "classes": [
+        "Compliance",
+        "Finance",
+        "General Documentation",
+        "Human Resources",
+        "Information Technology",
+        "Legal",
+        "Operations"
+      ],
+      "train_size": 63,
+      "test_size": 21,
+      "ngram_range": [
+        1,
+        2
+      ],
+      "supports_probabilities": false
+    },
+    {
+      "model_id": "random_forest_tfidf_130dbf83",
+      "algorithm": "random_forest",
+      "vectorizer": "tfidf",
+      "accuracy": 0.2381,
+      "precision_macro": 0.2395,
+      "recall_macro": 0.2381,
+      "f1_macro": 0.1714,
+      "confusion_matrix": [
+        [
+          0,
+          0,
+          2,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          2,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          3,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          2,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          3,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          2,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          3,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "classes": [
+        "Compliance",
+        "Finance",
+        "General Documentation",
+        "Human Resources",
+        "Information Technology",
+        "Legal",
+        "Operations"
+      ],
+      "train_size": 63,
+      "test_size": 21,
+      "ngram_range": [
+        1,
+        2
+      ],
+      "supports_probabilities": true
+    }
+  ]
+}
